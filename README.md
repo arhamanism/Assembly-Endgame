@@ -1,12 +1,63 @@
-# React + Vite
+Got it ✅
+Here’s your **README** in the same style as the Tenzies example, but adapted for your Assembly: Endgame project:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+# 🖥️ Assembly: Endgame – React
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A fun and interactive **word guessing game** built with React and styled with CSS. The objective is to guess the secret word before all programming languages are replaced by Assembly. Each wrong guess eliminates one language — save them all!
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧠 Game Rules
+
+* A random secret word is selected from the word bank.
+* Click a letter to guess it.
+* Correct guesses reveal the letter in the word.
+* Wrong guesses eliminate a programming language.
+* The game ends when:
+
+  * ✅ You guess all letters (you win 🎉)
+  * ❌ You run out of languages (Assembly takes over 😈)
+
+---
+
+## 🛠️ Features
+
+💡 Word guessing gameplay with visual feedback
+💀 Programming languages eliminated for wrong guesses
+🎉 Confetti celebration on win
+⚡ Fast and responsive UI with Vite
+🖱️ Interactive on-screen keyboard
+📜 Fun randomized farewell messages
+
+---
+
+## 🧩 Built With
+
+* **React**
+* **Vite**
+* **clsx** – Conditional class name handling
+* **react-confetti** – Win celebration animation
+
+---
+
+## 📦 Installation
+
+```bash
+# Clone the repo
+git clone https://github.com/your-username/assembly-endgame.git
+
+# Navigate into the project folder
+cd assembly-endgame
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+---
+
+Do you want me to also **add GitHub badges** like in the Tenzies example so your README looks more polished and professional? That would make it stand out more.
