@@ -1,8 +1,3 @@
-Got it ✅
-Here’s your **README** in the same style as the Tenzies example, but adapted for your Assembly: Endgame project:
-
----
-
 # 🖥️ Assembly: Endgame – React
 
 A fun and interactive **word guessing game** built with React and styled with CSS. The objective is to guess the secret word before all programming languages are replaced by Assembly. Each wrong guess eliminates one language — save them all!
@@ -57,7 +52,3 @@ npm install
 # Start the development server
 npm run dev
 ```
-
----
-
-Do you want me to also **add GitHub badges** like in the Tenzies example so your README looks more polished and professional? That would make it stand out more.
